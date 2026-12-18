@@ -1,8 +1,8 @@
 # Hi, I'm Jeremy 👋
 
-**Aviation professional | Linux enthusiast | Aspiring IT & OT Cybersecurity Professional**
+**Linux enthusiast | Aspiring IT & OT Cybersecurity Professional**
 
-I'm an aviation professional with a passion for technology, problem-solving and understanding how things work.
+I work in aviation, but I'm passionate about technology, problem-solving, and understanding how things work.
 
 Currently building my skills in Linux administration, networking, programming and cybersecurity, with a particular interest in Operational Technology (OT) and Industrial Control Systems (ICS).
 
